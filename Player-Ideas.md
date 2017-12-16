@@ -1,0 +1,5 @@
+- Ideas for the player
+- Start the first level and you have all the power ups and feel super strong
+- Lose at the first boss.
+- Your ship gets destroyed/humbled.
+- You have to rebuild your ship back to its former strength.
